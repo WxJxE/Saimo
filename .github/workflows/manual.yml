@@ -2,7 +2,7 @@ name: Atualizar
 
 on:
   schedule:
-    - cron: '0 */2 * * *' # Roda automaticamente a cada 2 horas
+    - cron: '0 */8 * * *'
   workflow_dispatch: # Permite rodar manualmente clicando em um botão na aba "Actions"
 
 permissions:
