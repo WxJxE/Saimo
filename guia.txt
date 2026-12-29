@@ -1,0 +1,3 @@
+# guia.txt de exemplo. Linhas com TAB entre os campos.
+guiatv	a&e	amc	axn	animal planet	band news	band sports	cartoon network	cinemax	cnn	combate	discovery channel	discovery home & health	discovery kids	discovery science	discovery theater	discovery turbo	discovery world	espn	ge	globo news	globoplay novelas	hbo	hbo 2	hbo family	hbo mundi	hbo plus	hbo pop	hbo signature	hbo xtreme	history	history 2	investigação discovery	jovem pan news	megapix	premiere clubes	runtime ação	record news	sbt news	sony	space	sportv	studio universal	tnt	tnt séries	telecine action	telecine cult	telecine fun	telecine pipoca	telecine premium	telecine touch	universal channel	warner
+feed	-	https://cesarovies.github.io/epg/epg.xml
