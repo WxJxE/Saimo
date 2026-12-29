@@ -1,0 +1,33 @@
+name: Atualizar
+
+on:
+  schedule:
+    - cron: '0 */2 * * *' # Roda automaticamente a cada 2 horas
+  workflow_dispatch: # Permite rodar manualmente clicando em um botão na aba "Actions"
+
+permissions:
+  contents: write # Permissão necessária para o GitHub salvar o arquivo gerado
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Executar script
+        run: python atualizar_catalogo.py # <-- Troque pelo nome real do seu arquivo .py
+
+      - name: Salvar alterações no repositório
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add canais.txt
+          git commit -m "Atualiza canais automaticamente" || exit 0
+          git pushn: echo "Hello ${{ inputs.name }}"
