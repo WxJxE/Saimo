@@ -1,4 +1,5 @@
 a&e
+adult swim
 amc
 axn
 animal planet
@@ -33,7 +34,19 @@ investigação discovery
 jovem pan news
 megapix
 premiere clubes
+premiere 2
+premiere 3
+premiere 4
+premiere 5
+premiere 6
+premiere 7
+runtime
 runtime ação
+runtime cinespanto
+runtime comédia
+runtime crime
+runtime familia
+runtime romance
 record news
 sbt news
 sony
