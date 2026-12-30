@@ -1,6 +1,3 @@
-#https://cesarovies.github.io/epg/epg.xml
-
-
 import os
 import re
 import sys
@@ -15,10 +12,8 @@ PASTA_DO_SCRIPT = os.path.dirname(os.path.abspath(__file__))
 #os.makedirs(PASTA_SAIDA, exist_ok=True)  # Cria a pasta automaticamente se não existir
 
 urls_m3u = [
-    "https://raw.githubusercontent.com/ItaloQroz/lista-SAIMO/refs/heads/main/listas/0-canais-completo.m3u",
-    "https://raw.githubusercontent.com/M4RC3L002/saimo-playlist/refs/heads/main/saimo-tv-todos-canais.m3u",
-    "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2027/refs/heads/master/S%C3%B3-Canais.m3u8",
-    "https://raw.githubusercontent.com/joncruzob/Iptv-Brasil-2026/refs/heads/main/Canais.m3u",
+  "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2027/refs/heads/master/S%C3%B3-Canais.m3u8",
+  "https://raw.githubusercontent.com/ItaloQroz/lista-SAIMO/refs/heads/main/listas/0-canais-completo.m3u",
 ]
 
 arquivo_filtro = os.path.join(PASTA_DO_SCRIPT, "permitidos.txt")
@@ -34,13 +29,11 @@ SINONIMOS = {
     "cartoonnetwork": ["cartoonnetwork", "cartoonnetwoork", "cartoon"],
     "cnn": ["cnn", "cnnbrasil"],
     "ge": ["ge", "getv", "globoesporte", "canaisge"],
-    "investigacaodiscovery": [
-        "investigacaodiscovery",
-        "id",
-        "discoveryid",
-        "idinvestigacaodiscovery",
-    ],
+    "discoveryhomehealth": ["discoveryhh"],
+    "investigacaodiscovery": ["investigacaodiscovery", "id", "discoveryid", "idinvestigacaodiscovery"],
+    "jovenpannews": ["jpnews"],
     "globoplaynovelas": ["globoplaynovelas", "novelasgloboplay"],
+    "runtimecinespanto": ["runtimecineespanto", "cinespanto"],
     "sony": ["sony", "sonychannel", "canalsony"],
     "studiouniversal": ["studiouniversal", "studio"],
     "tntseries": ["tntseries", "tntserie"],
