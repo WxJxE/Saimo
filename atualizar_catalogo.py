@@ -17,7 +17,7 @@ urls_m3u = [
 ]
 
 arquivo_filtro = os.path.join(PASTA_DO_SCRIPT, "permitidos.txt")
-arquivo_saida = os.path.join(PASTA_DO_SCRIPT, "canais.txt")
+arquivo_saida = os.path.join(PASTA_DO_SCRIPT, "catalogo.txt")
 arquivo_faltantes = os.path.join(PASTA_DO_SCRIPT, "nao_encontrados.txt")  # Ou use PASTA_DO_SCRIPT se quiser fora
 
 # Extensões de filmes e séries ignoradas
