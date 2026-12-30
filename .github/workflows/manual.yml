@@ -26,8 +26,8 @@ jobs:
 
       - name: Salvar alterações no repositório
         run: |
-          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.email "41898282+github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
           git add canais.txt
           git commit -m "Atualiza canais automaticamente" || exit 0
-          git pushn: echo "Hello ${{ inputs.name }}"
+          git push
