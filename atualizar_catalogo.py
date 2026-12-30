@@ -248,15 +248,8 @@ try:
     print(f"\nATENÇÃO: {len(faltantes)} canais da sua lista NÃO foram encontrados:")
     for item in faltantes:
       print(f"  - {item}")
-
-    with open(arquivo_faltantes, "w", encoding="utf-8") as f:
-      f.write("\n".join(faltantes))
-    print(f"\n(A lista acima também foi salva em '{arquivo_faltantes}')")
   else:
     print("\n100% dos canais do seu permitidos.txt foram encontrados!")
-    if os.path.exists(arquivo_faltantes):
-      os.remove(arquivo_faltantes)
-  print("-" * 40)
 
 except Exception as e:
   print(f"Erro geral ao processar as listas: {e}")
