@@ -251,15 +251,15 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30064.ts
 nome: Opção 16
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/26724.ts
 nome: Opção 17
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/118755
-nome: Opção 18
-fonte: http://on.viptv.stream/playott/2e5fd924a4ba8a3c17147a4910fb383c/live/21989.m3u8
-nome: Opção 19
-fonte: http://64.31.23.207:80/96795792/50165825/3460154.ts
-nome: Opção 20
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/232
-nome: Opção 21
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8662.ts
+nome: Opção 18
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/118755
+nome: Opção 19
+fonte: http://on.viptv.stream/playott/2e5fd924a4ba8a3c17147a4910fb383c/live/21989.m3u8
+nome: Opção 20
+fonte: http://64.31.23.207:80/96795792/50165825/3460154.ts
+nome: Opção 21
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/232
 nome: Opção 22
 
 canal: BAND NEWS
@@ -303,21 +303,21 @@ fonte: http://170.83.16.50/BAND_NEWS/index.m3u8
 nome: Opção 17
 fonte: http://170.83.49.66:8083/BANDNEWSHD/index.m3u8
 nome: Opção 18
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/103526.ts
-nome: Opção 19
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103526.ts
-nome: Opção 20
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71789.ts
-nome: Opção 21
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/118883
-nome: Opção 22
-fonte: http://31.43.191.125:8080/restream/restream/4834
-nome: Opção 23
-fonte: http://64.31.23.207:80/96795792/50165825/5298072.ts
-nome: Opção 24
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/466
-nome: Opção 25
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/11769.ts
+nome: Opção 19
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/103526.ts
+nome: Opção 20
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103526.ts
+nome: Opção 21
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71789.ts
+nome: Opção 22
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/118883
+nome: Opção 23
+fonte: http://31.43.191.125:8080/restream/restream/4834
+nome: Opção 24
+fonte: http://64.31.23.207:80/96795792/50165825/5298072.ts
+nome: Opção 25
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/466
 nome: Opção 26
 
 canal: SBT NEWS
@@ -511,21 +511,21 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30166.ts
 nome: Opção 17
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30167.ts
 nome: Opção 18
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/71839.ts
-nome: Opção 19
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/71838.ts
-nome: Opção 20
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71840.ts
-nome: Opção 21
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/380909
-nome: Opção 22
-fonte: https://amg01391-sbtinfast-amg01391c4-lg-br-4597.playouts.now.amagi.tv/playlist/amg01391-addigital-cnnbrasil-lgbr/playlist.m3u8
-nome: Opção 23
-fonte: http://64.31.23.207:80/96795792/50165825/5298075.ts
-nome: Opção 24
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/471
-nome: Opção 25
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8712.ts
+nome: Opção 19
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/71839.ts
+nome: Opção 20
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/71838.ts
+nome: Opção 21
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71840.ts
+nome: Opção 22
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/380909
+nome: Opção 23
+fonte: https://amg01391-sbtinfast-amg01391c4-lg-br-4597.playouts.now.amagi.tv/playlist/amg01391-addigital-cnnbrasil-lgbr/playlist.m3u8
+nome: Opção 24
+fonte: http://64.31.23.207:80/96795792/50165825/5298075.ts
+nome: Opção 25
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/471
 nome: Opção 26
 
 canal: JOVEM PAN NEWS
@@ -623,6 +623,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/297544.ts
 nome: Opção 23
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/237
 nome: Opção 24
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/30067.ts
+nome: Opção 25
 
 canal: GE TV
 logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5iHsMMu2hsV2aR_3jsX_nHLrVngc04G4_4Q&s
@@ -683,25 +685,25 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30148.ts
 nome: Opção 13
 fonte: http://64.31.23.207:80/96795792/50165825/297937.ts
 nome: Opção 14
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13508.ts
-nome: Opção 15
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/43928.ts
-nome: Opção 16
-fonte: http://31.43.191.125:8080/restream/restream/4841
-nome: Opção 17
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13508.ts
-nome: Opção 18
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/43928.ts
-nome: Opção 19
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13508.ts
-nome: Opção 20
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2576
-nome: Opção 21
-fonte: http://64.31.23.207:80/96795792/50165825/297938.ts
-nome: Opção 22
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2574
-nome: Opção 23
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/30148.ts
+nome: Opção 15
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13508.ts
+nome: Opção 16
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/43928.ts
+nome: Opção 17
+fonte: http://31.43.191.125:8080/restream/restream/4841
+nome: Opção 18
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13508.ts
+nome: Opção 19
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/43928.ts
+nome: Opção 20
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13508.ts
+nome: Opção 21
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2576
+nome: Opção 22
+fonte: http://64.31.23.207:80/96795792/50165825/297938.ts
+nome: Opção 23
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2574
 nome: Opção 24
 
 canal: DISCOVERY HOME & HEALTH
@@ -801,25 +803,25 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/93903.ts
 nome: Opção 13
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30151.ts
 nome: Opção 14
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13509.ts
-nome: Opção 15
-fonte: http://31.43.191.125:8080/restream/restream/4846
-nome: Opção 16
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13509.ts
-nome: Opção 17
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13509.ts
-nome: Opção 18
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71877.ts
-nome: Opção 19
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2581
-nome: Opção 20
-fonte: http://on.viptv.stream/playott/2e5fd924a4ba8a3c17147a4910fb383c/live/22160.m3u8
-nome: Opção 21
-fonte: http://64.31.23.207:80/96795792/50165825/297953.ts
-nome: Opção 22
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2579
-nome: Opção 23
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8746.ts
+nome: Opção 15
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13509.ts
+nome: Opção 16
+fonte: http://31.43.191.125:8080/restream/restream/4846
+nome: Opção 17
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13509.ts
+nome: Opção 18
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13509.ts
+nome: Opção 19
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71877.ts
+nome: Opção 20
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2581
+nome: Opção 21
+fonte: http://on.viptv.stream/playott/2e5fd924a4ba8a3c17147a4910fb383c/live/22160.m3u8
+nome: Opção 22
+fonte: http://64.31.23.207:80/96795792/50165825/297953.ts
+nome: Opção 23
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2579
 nome: Opção 24
 
 canal: DISCOVERY THEATER
@@ -855,23 +857,23 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/93904.ts
 nome: Opção 13
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30153.ts
 nome: Opção 14
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13510.ts
-nome: Opção 15
-fonte: http://31.43.191.125:8080/restream/restream/4847
-nome: Opção 16
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13510.ts
-nome: Opção 17
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13510.ts
-nome: Opção 18
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/71882.ts
-nome: Opção 19
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2586
-nome: Opção 20
-fonte: http://64.31.23.207:80/96795792/50165825/297956.ts
-nome: Opção 21
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2584
-nome: Opção 22
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8751.ts
+nome: Opção 15
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13510.ts
+nome: Opção 16
+fonte: http://31.43.191.125:8080/restream/restream/4847
+nome: Opção 17
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13510.ts
+nome: Opção 18
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13510.ts
+nome: Opção 19
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/71882.ts
+nome: Opção 20
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2586
+nome: Opção 21
+fonte: http://64.31.23.207:80/96795792/50165825/297956.ts
+nome: Opção 22
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2584
 nome: Opção 23
 
 canal: DISCOVERY TURBO
@@ -925,6 +927,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/297944.ts
 nome: Opção 22
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2589
 nome: Opção 23
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8756.ts
+nome: Opção 24
 
 canal: DISCOVERY WORLD
 logo: http://1.bp.blogspot.com/-nb1EQ-vyLXg/Xk70RwCpZSI/AAAAAAAACEM/6W2YKWTTrLEyrgWbh52Q7ixjjsGSlWnhgCLcBGAsYHQ/s1600/discoveryworld.png
@@ -977,6 +981,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/297959.ts
 nome: Opção 22
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2594
 nome: Opção 23
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8759.ts
+nome: Opção 24
 
 canal: ID - INVESTIGAÇÃO DISCOVERY
 logo: http://1.bp.blogspot.com/-Gecf4_UVW7Y/Xk70aNhiV0I/AAAAAAAACFs/1iczvzGT0XMxMqNaIWca9KCEgxaiuPuEgCLcBGAsYHQ/s1600/investigationdiscovery.png
@@ -1027,21 +1033,21 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30172.ts
 nome: Opção 21
 fonte: http://45.185.11.126:8000/play/a089/index.m3u8
 nome: Opção 22
-fonte: http://31.43.191.125:8080/restream/restream/4844
-nome: Opção 23
-fonte: https://eitvplay.appmembers.com.br/event61/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-nome: Opção 24
-fonte: http://138.204.86.4:8080/ID_HD/index.m3u8
-nome: Opção 25
-fonte: http://45.162.64.114/DISCOVERY_ID/index.m3u8
-nome: Opção 26
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2631
-nome: Opção 27
-fonte: http://64.31.23.207:80/96795792/50165825/297950.ts
-nome: Opção 28
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2629
-nome: Opção 29
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8933.ts
+nome: Opção 23
+fonte: http://31.43.191.125:8080/restream/restream/4844
+nome: Opção 24
+fonte: https://eitvplay.appmembers.com.br/event61/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+nome: Opção 25
+fonte: http://138.204.86.4:8080/ID_HD/index.m3u8
+nome: Opção 26
+fonte: http://45.162.64.114/DISCOVERY_ID/index.m3u8
+nome: Opção 27
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2631
+nome: Opção 28
+fonte: http://64.31.23.207:80/96795792/50165825/297950.ts
+nome: Opção 29
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2629
 nome: Opção 30
 
 canal: DISCOVERY KIDS
@@ -1077,21 +1083,21 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/38017.ts
 nome: Opção 13
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/38018.ts
 nome: Opção 14
-fonte: http://31.43.191.125:8080/restream/restream/4845
-nome: Opção 15
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/90250.ts
-nome: Opção 16
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71874.ts
-nome: Opção 17
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/71872.ts
-nome: Opção 18
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/367320
-nome: Opção 19
-fonte: http://64.31.23.207:80/96795792/50165825/297947.ts
-nome: Opção 20
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/362
-nome: Opção 21
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8743.ts
+nome: Opção 15
+fonte: http://31.43.191.125:8080/restream/restream/4845
+nome: Opção 16
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/90250.ts
+nome: Opção 17
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71874.ts
+nome: Opção 18
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/71872.ts
+nome: Opção 19
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/367320
+nome: Opção 20
+fonte: http://64.31.23.207:80/96795792/50165825/297947.ts
+nome: Opção 21
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/362
 nome: Opção 22
 
 canal: ESPN
@@ -1135,23 +1141,23 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/598917.ts
 nome: Opção 17
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/598918.ts
 nome: Opção 18
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/598913.ts
-nome: Opção 19
-fonte: http://31.43.191.125:8080/restream/restream/4854
-nome: Opção 20
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/598913.ts
-nome: Opção 21
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598913.ts
-nome: Opção 22
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71912.ts
-nome: Opção 23
-fonte: http://181.78.197.59:8000/play/a07z/index.m3u8
-nome: Opção 24
-fonte: https://grupoa.satlabscloud.com.br/ESPN1/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-nome: Opção 25
-fonte: http://64.31.23.207:80/96795792/50165825/3460184.ts
-nome: Opção 26
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598916.ts
+nome: Opção 19
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/598913.ts
+nome: Opção 20
+fonte: http://31.43.191.125:8080/restream/restream/4854
+nome: Opção 21
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/598913.ts
+nome: Opção 22
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598913.ts
+nome: Opção 23
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71912.ts
+nome: Opção 24
+fonte: http://181.78.197.59:8000/play/a07z/index.m3u8
+nome: Opção 25
+fonte: https://grupoa.satlabscloud.com.br/ESPN1/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+nome: Opção 26
+fonte: http://64.31.23.207:80/96795792/50165825/3460184.ts
 nome: Opção 27
 
 canal: GLOBO NEWS
@@ -1205,25 +1211,25 @@ fonte: http://45.185.11.126:8000/play/a08d/index.m3u8
 nome: Opção 22
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/478
 nome: Opção 23
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13523.ts
-nome: Opção 24
-fonte: http://31.43.191.125:8080/restream/restream/4864
-nome: Opção 25
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13523.ts
-nome: Opção 26
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13523.ts
-nome: Opção 27
-fonte: https://live.lixe.net/hls/g6/GLOBO%20News%20UHD%20TV/index.m3u8
-nome: Opção 28
-fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globonews/index.m3u8
-nome: Opção 29
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/380908
-nome: Opção 30
-fonte: http://64.31.23.207:80/96795792/50165825/5298079.ts
-nome: Opção 31
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/477
-nome: Opção 32
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/30169.ts
+nome: Opção 24
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13523.ts
+nome: Opção 25
+fonte: http://31.43.191.125:8080/restream/restream/4864
+nome: Opção 26
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13523.ts
+nome: Opção 27
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13523.ts
+nome: Opção 28
+fonte: https://live.lixe.net/hls/g6/GLOBO%20News%20UHD%20TV/index.m3u8
+nome: Opção 29
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globonews/index.m3u8
+nome: Opção 30
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/380908
+nome: Opção 31
+fonte: http://64.31.23.207:80/96795792/50165825/5298079.ts
+nome: Opção 32
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/477
 nome: Opção 33
 
 canal: HISTORY
@@ -1351,21 +1357,21 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31862.ts
 nome: Opção 15
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31863.ts
 nome: Opção 16
-fonte: https://eitvplay.appmembers.com.br/event87/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-nome: Opção 17
-fonte: http://138.204.86.4:8080/HBO/index.m3u8
-nome: Opção 18
-fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbo/index.m3u8
-nome: Opção 19
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18753
-nome: Opção 20
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18765
-nome: Opção 21
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18754
-nome: Opção 22
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18766
-nome: Opção 23
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8903.ts
+nome: Opção 17
+fonte: https://eitvplay.appmembers.com.br/event87/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+nome: Opção 18
+fonte: http://138.204.86.4:8080/HBO/index.m3u8
+nome: Opção 19
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbo/index.m3u8
+nome: Opção 20
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18753
+nome: Opção 21
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18765
+nome: Opção 22
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18754
+nome: Opção 23
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18766
 nome: Opção 24
 
 canal: HBO 2
@@ -1429,6 +1435,8 @@ fonte: https://eitvplay.appmembers.com.br/event88/index.m3u8?token=jzFQQe9OVYP1y
 nome: Opção 27
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18758
 nome: Opção 28
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8898.ts
+nome: Opção 29
 
 canal: HBO FAMILY
 logo: http://3.bp.blogspot.com/-aGkAuFCyafk/Xk8yLrRrrOI/AAAAAAAACJs/i7YTgH5c8WonAcJEje8dgmN1qTB7LOZKwCK4BGAYYCw/s400/HBO%2BFAMILY.png
@@ -1465,21 +1473,21 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31860.ts
 nome: Opção 14
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31861.ts
 nome: Opção 15
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13530.ts
-nome: Opção 16
-fonte: http://31.43.191.125:8080/restream/restream/4871
-nome: Opção 17
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13530.ts
-nome: Opção 18
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13530.ts
-nome: Opção 19
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72116.ts
-nome: Opção 20
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18761
-nome: Opção 21
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18762
-nome: Opção 22
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8900.ts
+nome: Opção 16
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13530.ts
+nome: Opção 17
+fonte: http://31.43.191.125:8080/restream/restream/4871
+nome: Opção 18
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13530.ts
+nome: Opção 19
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13530.ts
+nome: Opção 20
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72116.ts
+nome: Opção 21
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18761
+nome: Opção 22
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18762
 nome: Opção 23
 
 canal: HBO MUNDI
@@ -1511,19 +1519,19 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31864.ts
 nome: Opção 11
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/93900.ts
 nome: Opção 12
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13531.ts
-nome: Opção 13
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13531.ts
-nome: Opção 14
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13531.ts
-nome: Opção 15
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72122.ts
-nome: Opção 16
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/21254
-nome: Opção 17
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18774
-nome: Opção 18
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8905.ts
+nome: Opção 13
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13531.ts
+nome: Opção 14
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13531.ts
+nome: Opção 15
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13531.ts
+nome: Opção 16
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72122.ts
+nome: Opção 17
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/21254
+nome: Opção 18
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18774
 nome: Opção 19
 
 canal: HBO POP
@@ -1555,19 +1563,19 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31867.ts
 nome: Opção 11
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/93901.ts
 nome: Opção 12
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13533.ts
-nome: Opção 13
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13533.ts
-nome: Opção 14
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13533.ts
-nome: Opção 15
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103495.ts
-nome: Opção 16
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/21256
-nome: Opção 17
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18782
-nome: Opção 18
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8911.ts
+nome: Opção 13
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13533.ts
+nome: Opção 14
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13533.ts
+nome: Opção 15
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13533.ts
+nome: Opção 16
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103495.ts
+nome: Opção 17
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/21256
+nome: Opção 18
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18782
 nome: Opção 19
 
 canal: HBO SIGNATURE
@@ -1621,6 +1629,8 @@ fonte: https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20UHD%20TV/index.m3u8
 nome: Opção 22
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18770
 nome: Opção 23
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8914.ts
+nome: Opção 24
 
 canal: HBO PLUS
 logo: http://1.bp.blogspot.com/-IaVubC3e0w4/Xk70YuLghmI/AAAAAAAACFc/dfLAePYpBlwPazBj_MIh10M25XiQDMIpgCLcBGAsYHQ/s1600/hboplus.png
@@ -1655,15 +1665,15 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31865.ts
 nome: Opção 13
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31866.ts
 nome: Opção 14
-fonte: http://31.43.191.125:8080/restream/restream/4872
-nome: Opção 15
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/90692.ts
-nome: Opção 16
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/90692.ts
-nome: Opção 17
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/90697.ts
-nome: Opção 18
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/11771.ts
+nome: Opção 15
+fonte: http://31.43.191.125:8080/restream/restream/4872
+nome: Opção 16
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/90692.ts
+nome: Opção 17
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/90692.ts
+nome: Opção 18
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/90697.ts
 nome: Opção 19
 
 canal: HBO XTREME
@@ -1687,19 +1697,19 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31870.ts
 nome: Opção 7
 fonte: http://64.31.23.207:80/96795792/50165825/514129.ts
 nome: Opção 8
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13536.ts
-nome: Opção 9
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13536.ts
-nome: Opção 10
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13536.ts
-nome: Opção 11
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72138.ts
-nome: Opção 12
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18777
-nome: Opção 13
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18778
-nome: Opção 14
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8916.ts
+nome: Opção 9
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13536.ts
+nome: Opção 10
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13536.ts
+nome: Opção 11
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13536.ts
+nome: Opção 12
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72138.ts
+nome: Opção 13
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18777
+nome: Opção 14
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18778
 nome: Opção 15
 
 canal: PREMIERE CLUBES
@@ -1789,23 +1799,23 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/69029.ts
 nome: Opção 14
 fonte: http://64.31.23.207:80/96795792/50165825/3460213.ts
 nome: Opção 15
-fonte: http://on.viptv.stream/playott/2e5fd924a4ba8a3c17147a4910fb383c/live/21994.m3u8
-nome: Opção 16
-fonte: http://31.43.191.125:8080/restream/restream/4887
-nome: Opção 17
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72240.ts
-nome: Opção 18
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72238.ts
-nome: Opção 19
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103482.ts
-nome: Opção 20
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/127882
-nome: Opção 21
-fonte: http://64.31.23.207:80/96795792/50165825/3460214.ts
-nome: Opção 22
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/496
-nome: Opção 23
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/69028.ts
+nome: Opção 16
+fonte: http://on.viptv.stream/playott/2e5fd924a4ba8a3c17147a4910fb383c/live/21994.m3u8
+nome: Opção 17
+fonte: http://31.43.191.125:8080/restream/restream/4887
+nome: Opção 18
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72240.ts
+nome: Opção 19
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72238.ts
+nome: Opção 20
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103482.ts
+nome: Opção 21
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/127882
+nome: Opção 22
+fonte: http://64.31.23.207:80/96795792/50165825/3460214.ts
+nome: Opção 23
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/496
 nome: Opção 24
 
 canal: PREMIERE 3
@@ -1859,6 +1869,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/3460217.ts
 nome: Opção 22
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/501
 nome: Opção 23
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/69031.ts
+nome: Opção 24
 
 canal: PREMIERE 4
 logo: http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png
@@ -1911,6 +1923,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/3460220.ts
 nome: Opção 22
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/506
 nome: Opção 23
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108295.ts
+nome: Opção 24
 
 canal: PREMIERE 5
 logo: http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png
@@ -1965,6 +1979,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/3460223.ts
 nome: Opção 23
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/511
 nome: Opção 24
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108303.ts
+nome: Opção 25
 
 canal: PREMIERE 6
 logo: http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png
@@ -1999,25 +2015,25 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108310.ts
 nome: Opção 13
 fonte: http://64.31.23.207:80/96795792/50165825/3460225.ts
 nome: Opção 14
-fonte: http://on.viptv.stream/playott/2e5fd924a4ba8a3c17147a4910fb383c/live/21934.m3u8
-nome: Opção 15
-fonte: http://31.43.191.125:8080/restream/restream/4891
-nome: Opção 16
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103478.ts
-nome: Opção 17
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/103478.ts
-nome: Opção 18
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72256.ts
-nome: Opção 19
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/360927
-nome: Opção 20
-fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere6/index.m3u8
-nome: Opção 21
-fonte: http://64.31.23.207:80/96795792/50165825/3460226.ts
-nome: Opção 22
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/516
-nome: Opção 23
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108309.ts
+nome: Opção 15
+fonte: http://on.viptv.stream/playott/2e5fd924a4ba8a3c17147a4910fb383c/live/21934.m3u8
+nome: Opção 16
+fonte: http://31.43.191.125:8080/restream/restream/4891
+nome: Opção 17
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103478.ts
+nome: Opção 18
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/103478.ts
+nome: Opção 19
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72256.ts
+nome: Opção 20
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/360927
+nome: Opção 21
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere6/index.m3u8
+nome: Opção 22
+fonte: http://64.31.23.207:80/96795792/50165825/3460226.ts
+nome: Opção 23
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/516
 nome: Opção 24
 
 canal: PREMIERE 7
@@ -2049,23 +2065,23 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108316.ts
 nome: Opção 11
 fonte: http://64.31.23.207:80/96795792/50165825/3460228.ts
 nome: Opção 12
-fonte: http://on.viptv.stream/playott/2e5fd924a4ba8a3c17147a4910fb383c/live/21900.m3u8
-nome: Opção 13
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72258.ts
-nome: Opção 14
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/103477.ts
-nome: Opção 15
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72260.ts
-nome: Opção 16
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/360928
-nome: Opção 17
-fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere7/index.m3u8
-nome: Opção 18
-fonte: http://64.31.23.207:80/96795792/50165825/3460229.ts
-nome: Opção 19
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/521
-nome: Opção 20
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108315.ts
+nome: Opção 13
+fonte: http://on.viptv.stream/playott/2e5fd924a4ba8a3c17147a4910fb383c/live/21900.m3u8
+nome: Opção 14
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72258.ts
+nome: Opção 15
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/103477.ts
+nome: Opção 16
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72260.ts
+nome: Opção 17
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/360928
+nome: Opção 18
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere7/index.m3u8
+nome: Opção 19
+fonte: http://64.31.23.207:80/96795792/50165825/3460229.ts
+nome: Opção 20
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/521
 nome: Opção 21
 
 canal: RECORD NEWS
@@ -2113,8 +2129,6 @@ fonte: http://64.31.23.207:80/96795792/50165825/5298085.ts
 nome: Opção 19
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/485
 nome: Opção 20
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30170.ts
-nome: Opção 21
 
 canal: SONY
 logo: http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png
@@ -2327,21 +2341,21 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30126.ts
 nome: Opção 13
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30127.ts
 nome: Opção 14
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/69096.ts
-nome: Opção 15
-fonte: http://on.viptv.stream/playott/2e5fd924a4ba8a3c17147a4910fb383c/live/21892.m3u8
-nome: Opção 16
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/69096.ts
-nome: Opção 17
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/69096.ts
-nome: Opção 18
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72330.ts
-nome: Opção 19
-fonte: http://64.31.23.207:80/96795792/50165825/3460202.ts
-nome: Opção 20
-fonte: http://64.31.23.207:80/96795792/50165825/5299158.ts
-nome: Opção 21
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9111.ts
+nome: Opção 15
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/69096.ts
+nome: Opção 16
+fonte: http://on.viptv.stream/playott/2e5fd924a4ba8a3c17147a4910fb383c/live/21892.m3u8
+nome: Opção 17
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/69096.ts
+nome: Opção 18
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/69096.ts
+nome: Opção 19
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72330.ts
+nome: Opção 20
+fonte: http://64.31.23.207:80/96795792/50165825/3460202.ts
+nome: Opção 21
+fonte: http://64.31.23.207:80/96795792/50165825/5299158.ts
 nome: Opção 22
 
 canal: TNT SÉRIES
@@ -2539,23 +2553,23 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30136.ts
 nome: Opção 14
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30137.ts
 nome: Opção 15
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/24534.ts
-nome: Opção 16
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24534.ts
-nome: Opção 17
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24534.ts
-nome: Opção 18
-fonte: http://45.185.15.154:9080/stream/64/index.m3u8
-nome: Opção 19
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/615604
-nome: Opção 20
-fonte: http://31.43.191.125:8080/restream/restream/4910
-nome: Opção 21
-fonte: http://64.31.23.207:80/96795792/50165825/5378585.ts
-nome: Opção 22
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/617
-nome: Opção 23
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9128.ts
+nome: Opção 16
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/24534.ts
+nome: Opção 17
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24534.ts
+nome: Opção 18
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24534.ts
+nome: Opção 19
+fonte: http://45.185.15.154:9080/stream/64/index.m3u8
+nome: Opção 20
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/615604
+nome: Opção 21
+fonte: http://31.43.191.125:8080/restream/restream/4910
+nome: Opção 22
+fonte: http://64.31.23.207:80/96795792/50165825/5378585.ts
+nome: Opção 23
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/617
 nome: Opção 24
 
 canal: TELECINE FUN
@@ -2593,23 +2607,23 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30138.ts
 nome: Opção 14
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30139.ts
 nome: Opção 15
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/24535.ts
-nome: Opção 16
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24535.ts
-nome: Opção 17
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24535.ts
-nome: Opção 18
-fonte: http://45.185.15.154:9080/stream/63/index.m3u8
-nome: Opção 19
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/21281
-nome: Opção 20
-fonte: http://31.43.191.125:8080/restream/restream/4911
-nome: Opção 21
-fonte: http://64.31.23.207:80/96795792/50165825/5378588.ts
-nome: Opção 22
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/622
-nome: Opção 23
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9130.ts
+nome: Opção 16
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/24535.ts
+nome: Opção 17
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24535.ts
+nome: Opção 18
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24535.ts
+nome: Opção 19
+fonte: http://45.185.15.154:9080/stream/63/index.m3u8
+nome: Opção 20
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/21281
+nome: Opção 21
+fonte: http://31.43.191.125:8080/restream/restream/4911
+nome: Opção 22
+fonte: http://64.31.23.207:80/96795792/50165825/5378588.ts
+nome: Opção 23
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/622
 nome: Opção 24
 
 canal: TELECINE PIPOCA
@@ -2653,23 +2667,23 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30140.ts
 nome: Opção 17
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30141.ts
 nome: Opção 18
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/24536.ts
-nome: Opção 19
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24536.ts
-nome: Opção 20
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24536.ts
-nome: Opção 21
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/90658.ts
-nome: Opção 22
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/21282
-nome: Opção 23
-fonte: http://31.43.191.125:8080/restream/restream/4912
-nome: Opção 24
-fonte: http://64.31.23.207:80/96795792/50165825/5378592.ts
-nome: Opção 25
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/627
-nome: Opção 26
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9132.ts
+nome: Opção 19
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/24536.ts
+nome: Opção 20
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24536.ts
+nome: Opção 21
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24536.ts
+nome: Opção 22
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/90658.ts
+nome: Opção 23
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/21282
+nome: Opção 24
+fonte: http://31.43.191.125:8080/restream/restream/4912
+nome: Opção 25
+fonte: http://64.31.23.207:80/96795792/50165825/5378592.ts
+nome: Opção 26
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/627
 nome: Opção 27
 
 canal: TELECINE PREMIUM
@@ -2711,23 +2725,23 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30142.ts
 nome: Opção 16
 fonte: http://64.31.23.207:80/96795792/50165825/5378595.ts
 nome: Opção 17
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/24537.ts
-nome: Opção 18
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24537.ts
-nome: Opção 19
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24537.ts
-nome: Opção 20
-fonte: http://45.185.15.154:9080/stream/28/index.m3u8
-nome: Opção 21
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/21283
-nome: Opção 22
-fonte: http://31.43.191.125:8080/restream/restream/4913
-nome: Opção 23
-fonte: http://64.31.23.207:80/96795792/50165825/5378596.ts
-nome: Opção 24
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/632
-nome: Opção 25
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9134.ts
+nome: Opção 18
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/24537.ts
+nome: Opção 19
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24537.ts
+nome: Opção 20
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24537.ts
+nome: Opção 21
+fonte: http://45.185.15.154:9080/stream/28/index.m3u8
+nome: Opção 22
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/21283
+nome: Opção 23
+fonte: http://31.43.191.125:8080/restream/restream/4913
+nome: Opção 24
+fonte: http://64.31.23.207:80/96795792/50165825/5378596.ts
+nome: Opção 25
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/632
 nome: Opção 26
 
 canal: TELECINE TOUCH
@@ -2765,23 +2779,23 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30144.ts
 nome: Opção 14
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30145.ts
 nome: Opção 15
-fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/24538.ts
-nome: Opção 16
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24538.ts
-nome: Opção 17
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24538.ts
-nome: Opção 18
-fonte: http://45.185.15.154:9080/stream/29/index.m3u8
-nome: Opção 19
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/21284
-nome: Opção 20
-fonte: http://31.43.191.125:8080/restream/restream/4914
-nome: Opção 21
-fonte: http://64.31.23.207:80/96795792/50165825/5378599.ts
-nome: Opção 22
-fonte: http://dns.explouddev.com:80/632270679/F823j7133R/586
-nome: Opção 23
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9136.ts
+nome: Opção 16
+fonte: http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/24538.ts
+nome: Opção 17
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24538.ts
+nome: Opção 18
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24538.ts
+nome: Opção 19
+fonte: http://45.185.15.154:9080/stream/29/index.m3u8
+nome: Opção 20
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/21284
+nome: Opção 21
+fonte: http://31.43.191.125:8080/restream/restream/4914
+nome: Opção 22
+fonte: http://64.31.23.207:80/96795792/50165825/5378599.ts
+nome: Opção 23
+fonte: http://dns.explouddev.com:80/632270679/F823j7133R/586
 nome: Opção 24
 
 canal: UNIVERSAL CHANNEL
