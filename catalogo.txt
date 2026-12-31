@@ -259,6 +259,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/3460154.ts
 nome: Opção 20
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/232
 nome: Opção 21
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8662.ts
+nome: Opção 22
 
 canal: BAND NEWS
 logo: http://1.bp.blogspot.com/-gKeB31JX8Xo/Xk70NkypJQI/AAAAAAAACDY/WvdRe4gJKEUygQHJTlYRheW18D3S3WGDwCLcBGAsYHQ/s1600/bandnews.png
@@ -315,6 +317,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/5298072.ts
 nome: Opção 24
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/466
 nome: Opção 25
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/11769.ts
+nome: Opção 26
 
 canal: SBT NEWS
 logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQan6WSx6viELo6T7awPofzBEGnINF_DOUcUQ&s
@@ -521,6 +525,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/5298075.ts
 nome: Opção 24
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/471
 nome: Opção 25
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8712.ts
+nome: Opção 26
 
 canal: JOVEM PAN NEWS
 logo: http://logocanais.ddns.net/Logo/jp.png
@@ -695,6 +701,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/297938.ts
 nome: Opção 22
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2574
 nome: Opção 23
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/30148.ts
+nome: Opção 24
 
 canal: DISCOVERY HOME & HEALTH
 logo: http://1.bp.blogspot.com/-rcT1Fa94uEY/Xk70QDg9_VI/AAAAAAAACD8/dx5QGsd5jY4q9mzoovf_KlUpuD56__JwQCLcBGAsYHQ/s1600/discoveryhomehealth.png
@@ -811,6 +819,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/297953.ts
 nome: Opção 22
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2579
 nome: Opção 23
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8746.ts
+nome: Opção 24
 
 canal: DISCOVERY THEATER
 logo: http://1.bp.blogspot.com/-zmhzL_q8BuE/Xk70Q4GLrTI/AAAAAAAACEE/5VO8WJ7wWMAq17Ha1OP0hbtgrqoF1vFrQCLcBGAsYHQ/s1600/discoverytheater.png
@@ -861,6 +871,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/297956.ts
 nome: Opção 21
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2584
 nome: Opção 22
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8751.ts
+nome: Opção 23
 
 canal: DISCOVERY TURBO
 logo: http://1.bp.blogspot.com/--Gnd1cKRE40/Xk70Rq5scQI/AAAAAAAACEI/zJ6OQb7ctNUtUrNztpfVTBOevy9BVW6fwCLcBGAsYHQ/s1600/discoveryturbo.png
@@ -1029,6 +1041,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/297950.ts
 nome: Opção 28
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/2629
 nome: Opção 29
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8933.ts
+nome: Opção 30
 
 canal: DISCOVERY KIDS
 logo: http://1.bp.blogspot.com/-2AIyN1vVYJ4/Xk70P2tZPSI/AAAAAAAACD4/dB9uQ47TzcAMEu4qJU-lYcaBoscJWYKhgCLcBGAsYHQ/s1600/discoverykids.png
@@ -1077,6 +1091,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/297947.ts
 nome: Opção 20
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/362
 nome: Opção 21
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8743.ts
+nome: Opção 22
 
 canal: ESPN
 logo: http://1.bp.blogspot.com/-6WHUXIszhSo/Xk70ThUHf7I/AAAAAAAACEg/SiQTddgay9gyeGmfwBsvm57Fd4glh4wfgCLcBGAsYHQ/s1600/espn.png
@@ -1135,6 +1151,8 @@ fonte: https://grupoa.satlabscloud.com.br/ESPN1/index.m3u8?token=RGnYBgq1dxRk5Eu
 nome: Opção 25
 fonte: http://64.31.23.207:80/96795792/50165825/3460184.ts
 nome: Opção 26
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598916.ts
+nome: Opção 27
 
 canal: GLOBO NEWS
 logo: http://1.bp.blogspot.com/-JElazdWUyUo/Xk70WwgDZCI/AAAAAAAACFE/Fj8OKkbTSp03ONDEPgW9PzMlDWSmMx52QCLcBGAsYHQ/s1600/globonews.png
@@ -1205,6 +1223,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/5298079.ts
 nome: Opção 31
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/477
 nome: Opção 32
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/30169.ts
+nome: Opção 33
 
 canal: HISTORY
 logo: http://topxz.live/logos/Documentarios/HISTORY.png
@@ -1345,6 +1365,8 @@ fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18754
 nome: Opção 22
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18766
 nome: Opção 23
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8903.ts
+nome: Opção 24
 
 canal: HBO 2
 logo: http://1.bp.blogspot.com/-lDifYsJ1bkU/Xk70YgIlO9I/AAAAAAAACFY/H1zNEDSJMCwy4RC_c_8ol0eGstwkb4R7gCLcBGAsYHQ/s1600/hbo2.png
@@ -1457,6 +1479,8 @@ fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18761
 nome: Opção 21
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18762
 nome: Opção 22
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8900.ts
+nome: Opção 23
 
 canal: HBO MUNDI
 logo: http://1.bp.blogspot.com/-iDOUNw5LOkk/Xk8wvRpCdNI/AAAAAAAACJU/pBSJbJCTe8QU0img-Ad3NJlUVfXGKfapQCK4BGAYYCw/s400/HBO%2BMUND.png
@@ -1499,6 +1523,8 @@ fonte: http://dns.explouddev.com:80/632270679/F823j7133R/21254
 nome: Opção 17
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18774
 nome: Opção 18
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8905.ts
+nome: Opção 19
 
 canal: HBO POP
 logo: http://3.bp.blogspot.com/-cTWZC_SgeNg/Xk8w0j0Lk6I/AAAAAAAACJc/XYy3GlG6s7MGUPoSHeQ-f0ptS8qA3wmAACK4BGAYYCw/s400/HBO%2BPOP.png
@@ -1541,6 +1567,8 @@ fonte: http://dns.explouddev.com:80/632270679/F823j7133R/21256
 nome: Opção 17
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18782
 nome: Opção 18
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8911.ts
+nome: Opção 19
 
 canal: HBO SIGNATURE
 logo: http://3.bp.blogspot.com/-PPCtBFK9aH8/Xk8zIlyv2MI/AAAAAAAACJ4/f43e7e26c3252b5e24bbc9ca4fd4f13ddda888fddf3e0d8a19f5b45cf940aee1/s400/HBO%2BSIGNATURE.png
@@ -1635,6 +1663,8 @@ fonte: http://4t75eg.cloud/live/fernando935/mcPT62/90692.ts
 nome: Opção 17
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/90697.ts
 nome: Opção 18
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/11771.ts
+nome: Opção 19
 
 canal: HBO XTREME
 logo: http://3.bp.blogspot.com/-wpkT1kBB508/XmQfxsbum-I/AAAAAAAACTI/CWh7uRsUWmsEWbF8du8SchSJrkHM3-EAwCK4BGAYYCw/s400/HBO%2BXTRE.png
@@ -1669,6 +1699,8 @@ fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18777
 nome: Opção 13
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/18778
 nome: Opção 14
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8916.ts
+nome: Opção 15
 
 canal: PREMIERE CLUBES
 logo: http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png
@@ -1773,6 +1805,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/3460214.ts
 nome: Opção 22
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/496
 nome: Opção 23
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/69028.ts
+nome: Opção 24
 
 canal: PREMIERE 3
 logo: http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png
@@ -1983,6 +2017,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/3460226.ts
 nome: Opção 22
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/516
 nome: Opção 23
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108309.ts
+nome: Opção 24
 
 canal: PREMIERE 7
 logo: http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png
@@ -2029,6 +2065,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/3460229.ts
 nome: Opção 19
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/521
 nome: Opção 20
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108315.ts
+nome: Opção 21
 
 canal: RECORD NEWS
 logo: http://4.bp.blogspot.com/-nwyV2Oapghc/XmUXf5cBdNI/AAAAAAAACWs/m5dRX93VsokD8xiO7QID692c8KvL8cMUQCK4BGAYYCw/s400/RECORD%2BNEW.png
@@ -2075,6 +2113,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/5298085.ts
 nome: Opção 19
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/485
 nome: Opção 20
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30170.ts
+nome: Opção 21
 
 canal: SONY
 logo: http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png
@@ -2301,6 +2341,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/3460202.ts
 nome: Opção 20
 fonte: http://64.31.23.207:80/96795792/50165825/5299158.ts
 nome: Opção 21
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9111.ts
+nome: Opção 22
 
 canal: TNT SÉRIES
 logo: http://2.bp.blogspot.com/-y7VHTV5DRjI/XmQJE5dYI6I/AAAAAAAACRc/Elj48OGVvq0c0xzuK0Ksgct432_EKU1xgCK4BGAYYCw/s400/TNT%2BSERIES.png
@@ -2513,6 +2555,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/5378585.ts
 nome: Opção 22
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/617
 nome: Opção 23
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9128.ts
+nome: Opção 24
 
 canal: TELECINE FUN
 logo: http://2.bp.blogspot.com/-U4WH_IfwjL0/Xk81J1ihAbI/AAAAAAAACKE/zz1a5trjqeEu6PQbXNbrpKDe2ZXf7qWSgCK4BGAYYCw/s400/TELECINE%2BFUN.png
@@ -2565,6 +2609,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/5378588.ts
 nome: Opção 22
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/622
 nome: Opção 23
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9130.ts
+nome: Opção 24
 
 canal: TELECINE PIPOCA
 logo: http://1.bp.blogspot.com/-AR2UtKP1imM/Xk70ib8bFkI/AAAAAAAACHE/mopV-HfjVZoE3syeonIwTfcaDNasRwnrQCLcBGAsYHQ/s1600/tcpipoca.png
@@ -2623,6 +2669,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/5378592.ts
 nome: Opção 25
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/627
 nome: Opção 26
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9132.ts
+nome: Opção 27
 
 canal: TELECINE PREMIUM
 logo: http://1.bp.blogspot.com/-MDUGenGEDWY/Xk70ikb4lNI/AAAAAAAACHI/ppxKIf9EyBMqFa4gio-ZHs1-FKYODoDVQCLcBGAsYHQ/s1600/tcpremium.png
@@ -2679,6 +2727,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/5378596.ts
 nome: Opção 24
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/632
 nome: Opção 25
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9134.ts
+nome: Opção 26
 
 canal: TELECINE TOUCH
 logo: http://1.bp.blogspot.com/-xmlHLAgtCtc/Xk70jtK4nZI/AAAAAAAACHM/YTFmhUzOS3Qca5jxGg5O5-AKGgAXFbPLQCLcBGAsYHQ/s1600/tctouch.png
@@ -2731,6 +2781,8 @@ fonte: http://64.31.23.207:80/96795792/50165825/5378599.ts
 nome: Opção 22
 fonte: http://dns.explouddev.com:80/632270679/F823j7133R/586
 nome: Opção 23
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9136.ts
+nome: Opção 24
 
 canal: UNIVERSAL CHANNEL
 logo: http://1.bp.blogspot.com/-cl-zcjepRcU/Xk70nmSkZsI/AAAAAAAACH4/ROQDJ7TdojcAxCW6SVf9B1AoxlaV8KYfgCLcBGAsYHQ/s1600/universaltv.png
