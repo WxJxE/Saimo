@@ -9,17 +9,17 @@ fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81599.ts
 nome: Opção 2
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/23157.ts
 nome: Opção 3
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35224.ts
-nome: Opção 4
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35225.ts
-nome: Opção 5
+nome: Opção 4
 fonte: http://170.83.16.50/AeE/index.m3u8
-nome: Opção 6
+nome: Opção 5
 fonte: http://79.127.238.228:14551
-nome: Opção 7
+nome: Opção 6
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13497.ts
-nome: Opção 8
+nome: Opção 7
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13497.ts
+nome: Opção 8
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71761.ts
 nome: Opção 9
 
 canal: amc
@@ -53,18 +53,22 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/23691.ts
 nome: Principal
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/23691.ts
 nome: Opção 1
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81600.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/81600.ts
 nome: Opção 2
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/23692.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81600.ts
 nome: Opção 3
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35229.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/23692.ts
 nome: Opção 4
-fonte: http://170.83.16.50/AXN/index.m3u8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35228.ts
 nome: Opção 5
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71784.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35229.ts
 nome: Opção 6
-fonte: http://31.43.191.125:8080/restream/restream/4832
+fonte: http://170.83.16.50/AXN/index.m3u8
 nome: Opção 7
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71784.ts
+nome: Opção 8
+fonte: http://31.43.191.125:8080/restream/restream/4832
+nome: Opção 9
 
 canal: animal planet
 logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png
@@ -75,9 +79,9 @@ fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/304491.ts
 nome: Opção 1
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/304490.ts
 nome: Opção 2
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/304492.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/304490.ts
 nome: Opção 3
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/304492.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/304492.ts
 nome: Opção 4
 fonte: https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8
 nome: Opção 5
@@ -95,23 +99,23 @@ logo: https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg
 categoria: 11 NOTICIAS
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108367.ts
 nome: Principal
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/81596.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108367.ts
 nome: Opção 1
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81596.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/81596.ts
 nome: Opção 2
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/11769.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81596.ts
 nome: Opção 3
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30171.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/11769.ts
 nome: Opção 4
-fonte: http://170.83.16.50/BAND_NEWS/index.m3u8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30171.ts
 nome: Opção 5
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/103526.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/11769.ts
 nome: Opção 6
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103526.ts
+fonte: http://170.83.16.50/BAND_NEWS/index.m3u8
 nome: Opção 7
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71789.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/103526.ts
 nome: Opção 8
-fonte: http://31.43.191.125:8080/restream/restream/4834
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103526.ts
 nome: Opção 9
 
 canal: band sports
@@ -125,120 +129,122 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8662.ts
 nome: Opção 2
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30064.ts
 nome: Opção 3
-fonte: http://170.83.16.50/BAND_SPORTS/index.m3u8
-nome: Opção 4
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8662.ts
+nome: Opção 4
+fonte: http://170.83.16.50/BAND_SPORTS/index.m3u8
 nome: Opção 5
 
 canal: cartoon network
 logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png
 categoria: 08 INFANTIL
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8698.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8698.ts
 nome: Principal
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/125439.ts
-nome: Opção 1
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/125439.ts
-nome: Opção 2
+nome: Opção 1
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8699.ts
-nome: Opção 3
+nome: Opção 2
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/38015.ts
+nome: Opção 3
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/38016.ts
 nome: Opção 4
-fonte: http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
+fonte: https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
 nome: Opção 5
-fonte: http://31.43.191.125:8080/restream/restream/4837
+fonte: http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
 nome: Opção 6
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13504.ts
-nome: Opção 7
 fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/71831.ts
-nome: Opção 8
+nome: Opção 7
 
 canal: cinemax
 logo: https://i.imgur.com/cZWoJWD.png
 categoria: 06 FILMES
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8708.ts
 nome: Principal
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/107978.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8708.ts
 nome: Opção 1
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/107978.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/107978.ts
 nome: Opção 2
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8709.ts
 nome: Opção 3
-fonte: https://streaming.onnethn.com/CINEMAX/playlist.m3u8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35232.ts
 nome: Opção 4
-fonte: http://31.43.191.125:8080/restream/restream/4876
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35233.ts
 nome: Opção 5
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13505.ts
+fonte: https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 nome: Opção 6
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13505.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13505.ts
 nome: Opção 7
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/71836.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13505.ts
 nome: Opção 8
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/71836.ts
+nome: Opção 9
 
 canal: cnn
 logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png
 categoria: 11 NOTICIAS
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8711.ts
 nome: Principal
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8711.ts
-nome: Opção 1
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/81597.ts
-nome: Opção 2
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81597.ts
-nome: Opção 3
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8712.ts
-nome: Opção 4
+nome: Opção 1
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30166.ts
-nome: Opção 5
+nome: Opção 2
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30167.ts
-nome: Opção 6
+nome: Opção 3
 fonte: https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
-nome: Opção 7
+nome: Opção 4
 fonte: https://jmp2.uk/stvp-GBBD8000016N
-nome: Opção 8
+nome: Opção 5
 fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/71839.ts
-nome: Opção 9
+nome: Opção 6
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/71838.ts
+nome: Opção 7
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71840.ts
+nome: Opção 8
 
 canal: combate
 logo: https://i.imgur.com/ZPYK5jr.png
 categoria: 09 ESPORTES
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81586.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/81586.ts
 nome: Principal
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8714.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81586.ts
 nome: Opção 1
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8714.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8714.ts
 nome: Opção 2
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8716.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8714.ts
 nome: Opção 3
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30066.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8716.ts
 nome: Opção 4
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30067.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30066.ts
 nome: Opção 5
-fonte: http://31.43.191.125:8080/restream/restream/4838
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30067.ts
 nome: Opção 6
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13506.ts
-nome: Opção 7
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71846.ts
-nome: Opção 8
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/30067.ts
+nome: Opção 7
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13506.ts
+nome: Opção 8
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13506.ts
 nome: Opção 9
 
 canal: discovery channel
 logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png
 categoria: 10 DOCUMENTARIOS
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/131176.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8735.ts
 nome: Principal
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/91396.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/91396.ts
 nome: Opção 1
 fonte: http://102.129.186.182:81/discovery/index.m3u8
 nome: Opção 2
-fonte: http://45.171.64.30:6060/play/a032/index.m3u8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8736.ts
 nome: Opção 3
-fonte: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30148.ts
 nome: Opção 4
-fonte: http://31.43.191.125:8080/restream/restream/4841
+fonte: http://45.171.64.30:6060/play/a032/index.m3u8
 nome: Opção 5
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13508.ts
+fonte: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 nome: Opção 6
+fonte: http://31.43.191.125:8080/restream/restream/4841
+nome: Opção 7
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13508.ts
+nome: Opção 8
 
 canal: discovery home & health
 logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png
@@ -247,65 +253,61 @@ fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/90251.ts
 nome: Principal
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/71869.ts
 nome: Opção 1
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8739.ts
-nome: Opção 2
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8739.ts
-nome: Opção 3
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/91397.ts
-nome: Opção 4
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/91397.ts
-nome: Opção 5
+nome: Opção 2
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8740.ts
-nome: Opção 6
+nome: Opção 3
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8740.ts
-nome: Opção 7
+nome: Opção 4
 fonte: http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
-nome: Opção 8
+nome: Opção 5
 fonte: https://eitvplay.appmembers.com.br/event18/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-nome: Opção 9
+nome: Opção 6
 
 canal: discovery kids
 logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png
 categoria: 08 INFANTIL
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8742.ts
 nome: Principal
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/125440.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/125440.ts
 nome: Opção 1
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/38017.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8743.ts
 nome: Opção 2
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/38018.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/38017.ts
 nome: Opção 3
-fonte: https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8743.ts
 nome: Opção 4
-fonte: http://31.43.191.125:8080/restream/restream/4845
-nome: Opção 5
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/90250.ts
-nome: Opção 6
+nome: Opção 5
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71874.ts
-nome: Opção 7
+nome: Opção 6
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/71872.ts
-nome: Opção 8
+nome: Opção 7
 
 canal: discovery science
 logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png
 categoria: 10 DOCUMENTARIOS
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30151.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8745.ts
 nome: Principal
-fonte: http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/91402.ts
 nome: Opção 1
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13509.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/91402.ts
 nome: Opção 2
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71877.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30151.ts
 nome: Opção 3
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8746.ts
 nome: Opção 4
+fonte: http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
+nome: Opção 5
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/71877.ts
+nome: Opção 6
 
 canal: discovery theater
 logo: https://go4.pw/BRAZIL/THEATER.png
 categoria: Documentários
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/93904.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8748.ts
 nome: Principal
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30153.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/91401.ts
 nome: Opção 1
 fonte: http://31.43.191.125:8080/restream/restream/4847
 nome: Opção 2
@@ -317,30 +319,28 @@ logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_
 categoria: 10 DOCUMENTARIOS
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/91399.ts
 nome: Principal
-fonte: http://41.205.93.154/ESPNNEWS/index.m3u8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8756.ts
 nome: Opção 1
-fonte: http://31.43.191.125:8080/restream/restream/4849
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30156.ts
 nome: Opção 2
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/71886.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30155.ts
 nome: Opção 3
+fonte: http://41.205.93.154/ESPNNEWS/index.m3u8
+nome: Opção 4
+fonte: http://31.43.191.125:8080/restream/restream/4849
+nome: Opção 5
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/71886.ts
+nome: Opção 6
 
 canal: discovery world
 logo: https://i.imgur.com/yNFmUkE.png
 categoria: 10 DOCUMENTARIOS
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/91398.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/91398.ts
 nome: Principal
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8759.ts
-nome: Opção 1
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/93905.ts
-nome: Opção 2
 fonte: http://38.250.174.39:8199/play/a01i/index.m3u8
-nome: Opção 3
-fonte: http://31.43.191.125:8080/restream/restream/4850
-nome: Opção 4
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13513.ts
-nome: Opção 5
+nome: Opção 1
 fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/71887.ts
-nome: Opção 6
+nome: Opção 2
 
 canal: espn
 logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png
@@ -349,13 +349,13 @@ fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/594844.ts
 nome: Principal
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598914.ts
 nome: Opção 1
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598912.ts
-nome: Opção 2
 fonte: http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-nome: Opção 3
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/598917.ts
-nome: Opção 4
+nome: Opção 2
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/598918.ts
+nome: Opção 3
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598916.ts
+nome: Opção 4
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/598913.ts
 nome: Opção 5
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/598913.ts
 nome: Opção 6
@@ -365,10 +365,14 @@ nome: Opção 7
 canal: ge
 logo: https://mondrian.claro.com.br/channels/inverse/ge-tv.png
 categoria: Esportes
-fonte: https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist1080p.m3u8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/1139277.ts
 nome: Principal
-fonte: https://proxylinkurl.wored85282.workers.dev/https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1139277.ts
 nome: Opção 1
+fonte: https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist1080p.m3u8
+nome: Opção 2
+fonte: https://proxylinkurl.wored85282.workers.dev/https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
+nome: Opção 3
 
 canal: globo news
 logo: https://i.imgur.com/3yZyaCm.png
@@ -383,39 +387,39 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/81598.ts
 nome: Opção 3
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81598.ts
 nome: Opção 4
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30168.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8854.ts
 nome: Opção 5
-fonte: https://live.lixe.net/hls/g6/GLOBO%20News%20UHD%20TV/index.m3u8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30168.ts
 nome: Opção 6
-fonte: http://79.127.238.228:14093
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30169.ts
 nome: Opção 7
-fonte: http://31.43.191.125:8080/restream/restream/4864
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/30169.ts
 nome: Opção 8
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13523.ts
+fonte: https://live.lixe.net/hls/g6/GLOBO%20News%20UHD%20TV/index.m3u8
 nome: Opção 9
 
 canal: globoplay novelas
 logo: https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png
 categoria: 07 SERIES
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/107983.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9215.ts
 nome: Principal
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/107983.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9215.ts
 nome: Opção 1
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9216.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/107983.ts
 nome: Opção 2
-fonte: http://79.127.238.228:14455
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/107983.ts
 nome: Opção 3
-fonte: http://79.127.238.228:14455/VIVA.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9216.ts
 nome: Opção 4
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72427.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/33453.ts
 nome: Opção 5
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72428.ts
+fonte: http://79.127.238.228:14455
 nome: Opção 6
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/103450.ts
+fonte: http://79.127.238.228:14455/VIVA.ts
 nome: Opção 7
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13496.ts
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72427.ts
 nome: Opção 8
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/43930.ts
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72428.ts
 nome: Opção 9
 
 canal: hbo
@@ -423,14 +427,20 @@ logo: https://go4.pw/PORTUGAL/hbo_HD.png
 categoria: Filmes e Séries
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8902.ts
 nome: Principal
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/94381.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/94381.ts
 nome: Opção 1
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31863.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/94381.ts
 nome: Opção 2
-fonte: https://eitvplay.appmembers.com.br/event87/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8903.ts
 nome: Opção 3
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8903.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31862.ts
 nome: Opção 4
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31863.ts
+nome: Opção 5
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8903.ts
+nome: Opção 6
+fonte: https://eitvplay.appmembers.com.br/event87/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+nome: Opção 7
 
 canal: hbo 2
 logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png
@@ -447,58 +457,62 @@ fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8897.ts
 nome: Opção 4
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/94382.ts
 nome: Opção 5
-fonte: http://45.171.64.30:6060/play/a00i/index.m3u8
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/94382.ts
 nome: Opção 6
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8898.ts
+fonte: http://45.171.64.30:6060/play/a00i/index.m3u8
 nome: Opção 7
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31859.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8898.ts
 nome: Opção 8
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/93899.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31859.ts
 nome: Opção 9
 
 canal: hbo family
 logo: https://go4.pw/BRAZIL/FAMILY.png
 categoria: Filmes e Séries
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8901.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8901.ts
 nome: Principal
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/94383.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8901.ts
 nome: Opção 1
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/94383.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/94383.ts
 nome: Opção 2
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8900.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/94383.ts
 nome: Opção 3
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31861.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8900.ts
 nome: Opção 4
-fonte: http://31.43.191.125:8080/restream/restream/4871
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31861.ts
 nome: Opção 5
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13530.ts
-nome: Opção 6
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72116.ts
-nome: Opção 7
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8900.ts
+nome: Opção 6
+fonte: http://31.43.191.125:8080/restream/restream/4871
+nome: Opção 7
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13530.ts
 nome: Opção 8
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72116.ts
+nome: Opção 9
 
 canal: hbo mundi
 logo: http://1.bp.blogspot.com/-iDOUNw5LOkk/Xk8wvRpCdNI/AAAAAAAACJU/pBSJbJCTe8QU0img-Ad3NJlUVfXGKfapQCK4BGAYYCw/s400/HBO%2BMUND.png
 categoria: Filmes e Séries
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8904.ts
 nome: Principal
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8904.ts
-nome: Opção 1
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/94384.ts
-nome: Opção 2
+nome: Opção 1
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/94384.ts
-nome: Opção 3
+nome: Opção 2
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8905.ts
+nome: Opção 3
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31864.ts
 nome: Opção 4
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13531.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/93900.ts
 nome: Opção 5
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13531.ts
-nome: Opção 6
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72122.ts
-nome: Opção 7
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8905.ts
+nome: Opção 6
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13531.ts
+nome: Opção 7
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13531.ts
 nome: Opção 8
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72122.ts
+nome: Opção 9
 
 canal: hbo plus
 logo: https://go4.pw/LATINO/HBO+.png
@@ -511,17 +525,17 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/94385.ts
 nome: Opção 2
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/94385.ts
 nome: Opção 3
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/11771.ts
-nome: Opção 4
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31865.ts
-nome: Opção 5
+nome: Opção 4
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31866.ts
+nome: Opção 5
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/11771.ts
 nome: Opção 6
-fonte: http://31.43.191.125:8080/restream/restream/4872
-nome: Opção 7
 fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/90692.ts
-nome: Opção 8
+nome: Opção 7
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/90692.ts
+nome: Opção 8
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/90697.ts
 nome: Opção 9
 
 canal: hbo pop
@@ -529,23 +543,23 @@ logo: http://3.bp.blogspot.com/-cTWZC_SgeNg/Xk8w0j0Lk6I/AAAAAAAACJc/XYy3GlG6s7MG
 categoria: Filmes e Séries
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24593.ts
 nome: Principal
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24593.ts
-nome: Opção 1
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/94386.ts
-nome: Opção 2
+nome: Opção 1
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/94386.ts
-nome: Opção 3
+nome: Opção 2
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8911.ts
+nome: Opção 3
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31867.ts
 nome: Opção 4
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/93901.ts
 nome: Opção 5
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13533.ts
-nome: Opção 6
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13533.ts
-nome: Opção 7
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103495.ts
-nome: Opção 8
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8911.ts
+nome: Opção 6
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13533.ts
+nome: Opção 7
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13533.ts
+nome: Opção 8
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103495.ts
 nome: Opção 9
 
 canal: hbo signature
@@ -561,15 +575,15 @@ fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/94387.ts
 nome: Opção 3
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8914.ts
 nome: Opção 4
-fonte: http://31.43.191.125:8080/restream/restream/4873
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/31869.ts
 nome: Opção 5
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13534.ts
-nome: Opção 6
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13534.ts
-nome: Opção 7
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/90684.ts
-nome: Opção 8
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8914.ts
+nome: Opção 6
+fonte: http://31.43.191.125:8080/restream/restream/4873
+nome: Opção 7
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13534.ts
+nome: Opção 8
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13534.ts
 nome: Opção 9
 
 canal: hbo xtreme
@@ -581,50 +595,34 @@ fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13535.ts
 nome: Opção 1
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8916.ts
 nome: Opção 2
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13536.ts
-nome: Opção 3
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13536.ts
-nome: Opção 4
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72138.ts
-nome: Opção 5
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8916.ts
+nome: Opção 3
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13536.ts
+nome: Opção 4
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13536.ts
+nome: Opção 5
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72138.ts
 nome: Opção 6
 
 canal: history
 logo: https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png
 categoria: 10 DOCUMENTARIOS
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/304494.ts
-nome: Principal
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/304494.ts
-nome: Opção 1
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/304495.ts
-nome: Opção 2
 fonte: http://170.83.16.50/HISTORY/index.m3u8
-nome: Opção 3
+nome: Principal
 fonte: https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
-nome: Opção 4
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/304497.ts
-nome: Opção 5
+nome: Opção 1
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/90244.ts
-nome: Opção 6
+nome: Opção 2
 
 canal: history 2
 logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png
 categoria: 10 DOCUMENTARIOS
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/304498.ts
-nome: Principal
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/304498.ts
-nome: Opção 1
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/304499.ts
-nome: Opção 2
 fonte: https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
-nome: Opção 3
+nome: Principal
 fonte: https://eitvplay.appmembers.com.br/event39/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-nome: Opção 4
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/304501.ts
-nome: Opção 5
+nome: Opção 1
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/304501.ts
-nome: Opção 6
+nome: Opção 2
 
 canal: investigação discovery
 logo: http://beststorage4you.com:80/logoscanais/ID.png
@@ -635,16 +633,10 @@ fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/90243.ts
 nome: Opção 1
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/90243.ts
 nome: Opção 2
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8932.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8934.ts
 nome: Opção 3
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/8932.ts
-nome: Opção 4
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/91403.ts
-nome: Opção 5
 fonte: https://eitvplay.appmembers.com.br/event61/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-nome: Opção 6
-fonte: http://31.43.191.125:8080/restream/restream/4844
-nome: Opção 7
+nome: Opção 4
 
 canal: jovem pan news
 logo: https://images.pluto.tv/channels/6317ba014d4d040007227f72/colorLogoPNG.png
@@ -661,7 +653,7 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/167985.ts
 nome: Opção 4
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/167985.ts
 nome: Opção 5
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/107918.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/107918.ts
 nome: Opção 6
 fonte: https://jmp2.uk/plu-6317ba014d4d040007227f72.m3u8
 nome: Opção 7
@@ -683,15 +675,15 @@ fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/107982.ts
 nome: Opção 3
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/8962.ts
 nome: Opção 4
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35239.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35238.ts
 nome: Opção 5
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/43933.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35239.ts
 nome: Opção 6
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/43933.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/43933.ts
 nome: Opção 7
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72166.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/43933.ts
 nome: Opção 8
-fonte: http://31.43.191.125:8080/restream/restream/4877
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72166.ts
 nome: Opção 9
 
 canal: premiere clubes
@@ -707,23 +699,25 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/94194.ts
 nome: Opção 3
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/94194.ts
 nome: Opção 4
-fonte: http://31.43.191.125:8080/restream/restream/4892
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13583.ts
 nome: Opção 5
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72264.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13583.ts
 nome: Opção 6
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72264.ts
+nome: Opção 7
 
 canal: premiere 2
 logo: https://go4.pw/BRAZIL/PR.png
 categoria: Esportes
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9022.ts
 nome: Principal
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81582.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13576.ts
 nome: Opção 1
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/69028.ts
 nome: Opção 2
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/69029.ts
 nome: Opção 3
-fonte: http://31.43.191.125:8080/restream/restream/4887
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/69028.ts
 nome: Opção 4
 fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72240.ts
 nome: Opção 5
@@ -731,8 +725,6 @@ fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72238.ts
 nome: Opção 6
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103482.ts
 nome: Opção 7
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/69028.ts
-nome: Opção 8
 
 canal: premiere 3
 logo: https://go4.pw/BRAZIL/PR.png
@@ -741,22 +733,20 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13577.ts
 nome: Principal
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/69030.ts
 nome: Opção 1
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/81583.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81583.ts
 nome: Opção 2
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/69031.ts
 nome: Opção 3
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30051.ts
 nome: Opção 4
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9026.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/69031.ts
 nome: Opção 5
-fonte: http://31.43.191.125:8080/restream/restream/4888
-nome: Opção 6
 fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72242.ts
-nome: Opção 7
+nome: Opção 6
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72242.ts
-nome: Opção 8
+nome: Opção 7
 fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72243.ts
-nome: Opção 9
+nome: Opção 8
 
 canal: premiere 4
 logo: https://go4.pw/BRAZIL/PR.png
@@ -769,13 +759,13 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/81616.ts
 nome: Opção 2
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81616.ts
 nome: Opção 3
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108297.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108295.ts
 nome: Opção 4
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108298.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108297.ts
 nome: Opção 5
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108300.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108298.ts
 nome: Opção 6
-fonte: http://31.43.191.125:8080/restream/restream/4889
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108300.ts
 nome: Opção 7
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72247.ts
 nome: Opção 8
@@ -795,7 +785,7 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108304.ts
 nome: Opção 3
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108306.ts
 nome: Opção 4
-fonte: http://31.43.191.125:8080/restream/restream/4890
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108303.ts
 nome: Opção 5
 fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72250.ts
 nome: Opção 6
@@ -803,24 +793,28 @@ fonte: http://4t75eg.cloud/live/fernando935/mcPT62/103479.ts
 nome: Opção 7
 fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72251.ts
 nome: Opção 8
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108303.ts
-nome: Opção 9
 
 canal: premiere 6
 logo: https://go4.pw/BRAZIL/PR.png
 categoria: Esportes
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108308.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108307.ts
 nome: Principal
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/82753.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108308.ts
 nome: Opção 1
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103478.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/82753.ts
 nome: Opção 2
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/103478.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/82753.ts
 nome: Opção 3
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72256.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108309.ts
 nome: Opção 4
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108309.ts
 nome: Opção 5
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/103478.ts
+nome: Opção 6
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/103478.ts
+nome: Opção 7
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72256.ts
+nome: Opção 8
 
 canal: premiere 7
 logo: https://go4.pw/BRAZIL/PR.png
@@ -831,13 +825,13 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108317.ts
 nome: Opção 1
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108315.ts
 nome: Opção 2
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72258.ts
-nome: Opção 3
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/103477.ts
-nome: Opção 4
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72260.ts
-nome: Opção 5
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108315.ts
+nome: Opção 3
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72258.ts
+nome: Opção 4
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/103477.ts
+nome: Opção 5
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72260.ts
 nome: Opção 6
 
 canal: runtime
@@ -901,10 +895,8 @@ fonte: http://170.83.16.50/RECORD_NEWS/index.m3u8
 nome: Opção 5
 fonte: https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
 nome: Opção 6
-fonte: http://31.43.191.125:8080/restream/restream/4895
-nome: Opção 7
 fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72272.ts
-nome: Opção 8
+nome: Opção 7
 
 canal: sbt news
 logo: https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg
@@ -913,14 +905,16 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/1129619.ts
 nome: Principal
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1129619.ts
 nome: Opção 1
-fonte: https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/1129618.ts
 nome: Opção 2
-fonte: https://sbtnews.maissbt.com/3.m3u8
+fonte: https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 nome: Opção 3
-fonte: https://live.lixe.net/hls/g2/SBT%20NEWS%20UHD%20TV/index.m3u8
+fonte: https://sbtnews.maissbt.com/3.m3u8
 nome: Opção 4
-fonte: https://sbtnews.maissbt.com/index.m3u8
+fonte: https://live.lixe.net/hls/g2/SBT%20NEWS%20UHD%20TV/index.m3u8
 nome: Opção 5
+fonte: https://sbtnews.maissbt.com/index.m3u8
+nome: Opção 6
 
 canal: sony
 logo: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png
@@ -941,9 +935,9 @@ fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108180.ts
 nome: Opção 6
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9099.ts
 nome: Opção 7
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35243.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35242.ts
 nome: Opção 8
-fonte: http://170.83.16.50/SONY_CHANNEL/index.m3u8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35243.ts
 nome: Opção 9
 
 canal: space
@@ -957,37 +951,33 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108181.ts
 nome: Opção 2
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108181.ts
 nome: Opção 3
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9102.ts
-nome: Opção 4
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35245.ts
-nome: Opção 5
 fonte: https://jmp2.uk/rok-4d62b7d4fc91fbc2b528eb10857d7ab8.m3u8
-nome: Opção 6
+nome: Opção 4
 fonte: http://31.43.191.125:8080/restream/restream/4901
-nome: Opção 7
+nome: Opção 5
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/13585.ts
-nome: Opção 8
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/13585.ts
-nome: Opção 9
+nome: Opção 6
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/90633.ts
+nome: Opção 7
 
 canal: sportv
 logo: https://go4.pw/BRAZIL/SP.png
 categoria: Esportes
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9107.ts
 nome: Principal
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/81591.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9107.ts
 nome: Opção 1
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81591.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/81591.ts
 nome: Opção 2
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9111.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/81591.ts
 nome: Opção 3
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30127.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9111.ts
 nome: Opção 4
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/69096.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30127.ts
 nome: Opção 5
-fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72330.ts
-nome: Opção 6
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9111.ts
+nome: Opção 6
+fonte: http://4t75eg.cloud/live/fernando935/mcPT62/72330.ts
 nome: Opção 7
 
 canal: studio universal
@@ -999,40 +989,42 @@ fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9115.ts
 nome: Opção 1
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108183.ts
 nome: Opção 2
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9117.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108183.ts
 nome: Opção 3
-fonte: http://187.102.210.46/universo/index.m3u8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9117.ts
 nome: Opção 4
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72337.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35247.ts
 nome: Opção 5
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72335.ts
+fonte: http://187.102.210.46/universo/index.m3u8
 nome: Opção 6
-fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/103467.ts
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72337.ts
 nome: Opção 7
+fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72335.ts
+nome: Opção 8
+fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/103467.ts
+nome: Opção 9
 
 canal: tnt
 logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png
 categoria: 06 FILMES
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/594020.ts
 nome: Principal
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/594020.ts
-nome: Opção 1
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/594019.ts
-nome: Opção 2
+nome: Opção 1
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/594019.ts
-nome: Opção 3
+nome: Opção 2
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/594023.ts
-nome: Opção 4
+nome: Opção 3
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/594025.ts
-nome: Opção 5
+nome: Opção 4
 fonte: http://45.171.64.30:6060/play/a03i/index.m3u8
-nome: Opção 6
+nome: Opção 5
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/594021.ts
-nome: Opção 7
+nome: Opção 6
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/594021.ts
-nome: Opção 8
+nome: Opção 7
 fonte: http://4t75eg.cloud/live/frc-561250/Yrwa1z/72377.ts
-nome: Opção 9
+nome: Opção 8
 
 canal: tnt séries
 logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png
@@ -1041,15 +1033,15 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9144.ts
 nome: Principal
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9144.ts
 nome: Opção 1
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108184.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/108184.ts
 nome: Opção 2
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9145.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/108184.ts
 nome: Opção 3
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35255.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9145.ts
 nome: Opção 4
-fonte: https://streaming.onnethn.com/TNT_SERIES/index.m3u8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/35255.ts
 nome: Opção 5
-fonte: http://31.43.191.125:8080/restream/restream/4916
+fonte: https://streaming.onnethn.com/TNT_SERIES/index.m3u8
 nome: Opção 6
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24156.ts
 nome: Opção 7
@@ -1061,11 +1053,11 @@ nome: Opção 9
 canal: telecine action
 logo: https://i.imgur.com/BHYWG0h.png
 categoria: 06 FILMES
-fonte: http://46.151.196.223:14326
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/594856.ts
 nome: Principal
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9126.ts
+fonte: http://46.151.196.223:14326
 nome: Opção 1
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9126.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9126.ts
 nome: Opção 2
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/94375.ts
 nome: Opção 3
@@ -1073,13 +1065,13 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9127.ts
 nome: Opção 4
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30134.ts
 nome: Opção 5
-fonte: http://46.151.196.223:14326/
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30135.ts
 nome: Opção 6
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24533.ts
+fonte: http://46.151.196.223:14326/
 nome: Opção 7
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24533.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24533.ts
 nome: Opção 8
-fonte: http://4t75eg.cloud/live/hZ9He8/1Uf2Uw/72346.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24533.ts
 nome: Opção 9
 
 canal: telecine cult
@@ -1099,11 +1091,11 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30136.ts
 nome: Opção 5
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30137.ts
 nome: Opção 6
-fonte: http://45.185.15.154:9080/stream/64/index.m3u8
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9128.ts
 nome: Opção 7
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24534.ts
+fonte: http://45.185.15.154:9080/stream/64/index.m3u8
 nome: Opção 8
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24534.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24534.ts
 nome: Opção 9
 
 canal: telecine fun
@@ -1113,37 +1105,41 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9129.ts
 nome: Principal
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9129.ts
 nome: Opção 1
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/94377.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/94377.ts
 nome: Opção 2
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9130.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/94377.ts
 nome: Opção 3
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30139.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9130.ts
 nome: Opção 4
-fonte: http://45.185.15.154:9080/stream/63/index.m3u8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30138.ts
 nome: Opção 5
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24535.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30139.ts
 nome: Opção 6
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9130.ts
 nome: Opção 7
+fonte: http://45.185.15.154:9080/stream/63/index.m3u8
+nome: Opção 8
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24535.ts
+nome: Opção 9
 
 canal: telecine pipoca
 logo: https://go4.pw/AMERICA/BRASIL/TELECINE-TOUCH-1.png
 categoria: Filmes e Séries
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/594855.ts
-nome: Principal
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9131.ts
-nome: Opção 1
+nome: Principal
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9131.ts
-nome: Opção 2
+nome: Opção 1
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/94378.ts
-nome: Opção 3
+nome: Opção 2
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/94378.ts
-nome: Opção 4
+nome: Opção 3
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9132.ts
-nome: Opção 5
+nome: Opção 4
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30140.ts
-nome: Opção 6
+nome: Opção 5
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30141.ts
+nome: Opção 6
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9132.ts
 nome: Opção 7
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24536.ts
 nome: Opção 8
@@ -1153,21 +1149,21 @@ nome: Opção 9
 canal: telecine premium
 logo: https://go4.pw/AMERICA/BRASIL/TELECINE-TOUCH-1.png
 categoria: Filmes e Séries
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9133.ts
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9133.ts
 nome: Principal
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/9134.ts
 nome: Opção 1
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30142.ts
 nome: Opção 2
-fonte: http://45.185.15.154:9080/stream/28/index.m3u8
-nome: Opção 3
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24537.ts
-nome: Opção 4
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24537.ts
-nome: Opção 5
-fonte: http://31.43.191.125:8080/restream/restream/4913
-nome: Opção 6
 fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9134.ts
+nome: Opção 3
+fonte: http://45.185.15.154:9080/stream/28/index.m3u8
+nome: Opção 4
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24537.ts
+nome: Opção 5
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24537.ts
+nome: Opção 6
+fonte: http://31.43.191.125:8080/restream/restream/4913
 nome: Opção 7
 
 canal: telecine touch
@@ -1187,11 +1183,11 @@ fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30144.ts
 nome: Opção 5
 fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/30145.ts
 nome: Opção 6
-fonte: http://45.185.15.154:9080/stream/29/index.m3u8
+fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9136.ts
 nome: Opção 7
-fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24538.ts
+fonte: http://45.185.15.154:9080/stream/29/index.m3u8
 nome: Opção 8
-fonte: http://acaidopt.org:80/3llohwk4g9/kwf099q30o/24538.ts
+fonte: http://governosptx.org:80/3llohwk4g9/kwf099q30o/24538.ts
 nome: Opção 9
 
 canal: universal channel
