@@ -1,64 +1,46 @@
 a&e
-amc
 axn
+amc
 animal planet
 band news
 band sports
+bbc news uk
 cartoon network
 cinemax
-cnn
+cnn brasil
+cnn internacional
 combate
 discovery channel
-discovery home & health
-discovery kids
-discovery science
-discovery theater
-discovery turbo
-discovery world
-espn
-ge
-globo news
+euronews portuguese
+fox sports
+globonews
 globoplay novelas
 hbo
-hbo 2
-hbo family
-hbo mundi
-hbo plus
-hbo pop
-hbo signature
-hbo xtreme
+hbo2
 history
 history 2
-investigação discovery
 jovem pan news
 megapix
+nba tv
+nbc news
+nfl channel
+nhl network
+premiere
 premiere clubes
-premiere 2
-premiere 3
-premiere 4
-premiere 5
-premiere 6
-premiere 7
-runtime
-runtime ação
-runtime cinespanto
-runtime comédia
-runtime crime
-runtime familia
-runtime romance
+racer brasil
+rally tv
 record news
+reuters
+runtime acao
+runtime cinespanto
+runtime crime
+runtime tv
 sbt news
-sony
-space
+sony channel
 sportv
-studio universal
-tnt
-tnt séries
 telecine action
 telecine cult
 telecine fun
 telecine pipoca
 telecine premium
-telecine touch
-universal channel
 warner
