@@ -10,11 +10,8 @@ PASTA_DO_SCRIPT = os.path.dirname(os.path.abspath(__file__))
 
 urls_m3u = [
 #    "https://raw.githubusercontent.com/M4RC3L002/saimo-playlist/refs/heads/main/saimo-tv-todos-canais.m3u",
-    "https://raw.githubusercontent.com/rmf191084-byte/lista-iptv-brasil-gratuita/refs/heads/main/lista_tv_leve.m3u",
+    "https://tinyurl.com/Saimoiptv",
     "https://raw.githubusercontent.com/ItaloQroz/lista-SAIMO/refs/heads/main/listas/0-canais-completo.m3u",
-    "https://raw.githubusercontent.com/joncruzob/Iptv-Brasil-2026/refs/heads/main/Canais.m3u",
-#    "https://raw.githubusercontent.com/joncruzob/Iptv-Brasil-2026/refs/heads/main/Canais_Rapidos.m3u",
-    "https://raw.githubusercontent.com/josemtocco/runtime-vod-m3u/refs/heads/main/playlists/runtime_vod.m3u",
 ]
 
 arquivo_filtro = os.path.join(PASTA_DO_SCRIPT, "permitidos.txt")
@@ -22,30 +19,61 @@ arquivo_saida = os.path.join(PASTA_DO_SCRIPT, "catalogo.txt")
 
 # Configurações de Validação
 TIMEOUT_VALIDACAO = 10       # Segundos máximos de espera por link
-MAX_WORKERS = 15            # Quantidade de links testados simultaneamente
-LIMITE_FONTES_POR_CANAL = 10 # Salva no máximo os N melhores links funcionais por canal (0 = sem limite)
+MAX_WORKERS = 2            # Quantidade de links testados simultaneamente
+LIMITE_FONTES_POR_CANAL = 0 # Salva no máximo os N melhores links funcionais por canal (0 = sem limite)
 
 # Extensões e padrões ignorados
 EXTENSOES_VOD = (".mp4", ".mkv", ".avi", ".mov", ".wmv", ".flv")
 DOMINIOS_IGNORADOS = ("youtube.com", "youtu.be")
 
 SINONIMOS = {
-    "ae": ["ae", "aechannel", "aebrasil", "aelatinamericabrazil"],
-    "cartoonnetwork": ["cartoonnetwork", "cartoonnetwoork", "cartoon", "cartoonnetworklatinamericabrazil"],
-    "cnnbrasil": ["cnn", "cnnbrasil"],
-    "getv": ["ge", "getv", "globoesporte", "canaisge"],
-    "discoveryhomehealth": ["discoveryhh", "discoveryhomehealth", "dischomehealth"],
-    "investigacaodiscovery": ["investigacaodiscovery", "id", "discoveryid", "idinvestigacaodiscovery"],
-    "jovempannews": ["jovempannews", "jpnews", "jovempan"],
-    "globoplaynovelas": ["globoplaynovelas", "novelasgloboplay"],
-    "runtimecinespanto": ["runtimecinespanto", "runtimecineespanto", "cinespanto"],
-    "sonychannel": ["sony", "sonychannel", "canalsony"],
-    "studiouniversal": ["studiouniversal", "studio", "studiouniversallatinamericabrazil"],
-    "tntseries": ["tntseries", "tntserie"],
-    "universaltv": ["universalchannel", "universaltv", "universal"],
-    "warnerchannel": ["warner", "warnerchannel", "warnertv"],
-    "redetv": ["redetv", "redetvmais"],
-    "record": ["record", "recordtv"],
+    "ae": ["aelatinamericabrasil", "aelatinamericabrazil"],
+    "axn": ["axn"],
+    "amc": ["amc"],
+    "animalplanet": ["animalplanet"],
+    "bandnews": ["bandnews"],
+    "bandsports": ["bandsports"],
+    "bbcnewsuk": ["bbcnewsuk"],
+    "cartoonnetwork": ["cartoonnetwork"],
+    "cinemax": ["cinemax"],
+    "cnnbrasil": ["cnnbrasil"],
+    "cnninternacional": ["cnn", "cnninternational", "cnninternationallatinaamerica"],
+    "combate": ["combate"],
+    "discoverychannel": ["discovery", "discoverychannel"],
+    "euronewsportugues": ["euronewsportuguese", "euronewsportugues"],
+    "foxsports": ["foxsports"],
+    "globonews": ["globonews"],
+    "globoplaynovelas": ["globoplaynovelas"],
+    "hbo": ["hbo"],
+    "hbo2": ["hbo2"],
+    "history": ["history"],
+    "history2": ["history2"],
+    "jovempannews": ["jovempannews"],
+    "megapix": ["megapix"],
+    "nbatv": ["nbatv"],
+    "nbcnews": ["nbcnewsnow", "nbcnews"],
+    "nflchannel": ["nflchannel"],
+    "nflnetwork": ["nflnetwork"],
+    "nhlnetwork": ["nhlnetwork"],
+    "premiere": ["premiere"],
+    "premiereclubes": ["premiereclubes"],
+    "racerbrasil": ["racerbrasil"],
+    "rallytv": ["rallytv"],
+    "recordnews": ["recordnews"],
+    "reuters": ["reuterstv"],
+    "runtimeacao": ["runtimeacao", "runtimeacaobrasil"],
+    "runtimecinespanto": ["runtimecinespanto", "runtimecinespantoterroresuspense", "runtimecinespantoterroresuspensebrasil"],
+    "runtimecrime": ["runtimecrime", "runtimecrimebrasil"],
+    "runtimetv": ["runtimetv", "runtimetvefilmes", "runtime"],
+    "sbtnews": ["sbbtnews"],
+    "sonychannel": ["sonychannel"],
+    "sportv": ["sportv"],
+    "telecineaction": ["telecineaction"],
+    "telecinecult": ["telecinecult"],
+    "telecinefun": ["telecinefun"],
+    "telecinepipoca": ["telecinepipoca"],
+    "telecinepremium": ["telecinepremium"],
+    "warner": ["warnerbrasil"]
 }
 
 
